@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1200" height="270" viewBox="0 0 1200 270" role="img" aria-labelledby="title">
+  <title id="title">此时此刻，非你莫属 · The time is now. You’re the one.</title>
+  <defs>
+    <clipPath id="frame"><rect width="1200" height="270" rx="18"/></clipPath>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#11325b"/>
+      <stop offset=".28" stop-color="#597ea0"/>
+      <stop offset=".49" stop-color="#e6a493"/>
+      <stop offset=".72" stop-color="#ffcd93"/>
+    </linearGradient>
+    <radialGradient id="dawn" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="287"
+                    gradientTransform="translate(959 157) scale(1 .56)">
+      <stop stop-color="#fff9cb"/>
+      <stop offset=".32" stop-color="#ffcd7f"/>
+      <stop offset=".63" stop-color="#ffa063" stop-opacity=".51"/>
+      <stop offset="1" stop-color="#ff9156" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="night">
+      <stop stop-color="#0b1c36"/>
+      <stop offset=".46" stop-color="#102b4d"/>
+      <stop offset=".58" stop-color="#15385c" stop-opacity=".94"/>
+      <stop offset=".78" stop-color="#17446c" stop-opacity="0"/>
+    </linearGradient>
+    <path id="pine" d="M0 0l-3 15 2-1-6 12 4-1-7 12 6-2-9 14 9-3-12 17 14-4v8h4v-8l13 4-10-16 8 2-9-14 6 2-7-12 4 1-6-12 2 1Z"/>
+    <path id="star" d="M0-6Q.5-.5 5 0Q.5.5 0 6Q-.5.5-5 0Q-.5-.5 0-6" fill="#fff6d8"/>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <!-- 晨光和薄云 -->
+    <rect width="1200" height="270" fill="url(#sky)"/>
+    <rect width="1200" height="270" fill="url(#dawn)"/>
+    <circle cx="959" cy="145" r="56" fill="#fff8cd"/>
+    <g fill="#ffe4b8" opacity=".67">
+      <path d="M802 115l57-3 14 1 17-3 53 4-86 2Zm164-14 41-2 21-5 34 2 65-3-24 5-60 3Z"/>
+      <path d="M849 137l39-6 24 2 55 2Zm139-11 52-4 16-3 40 3 55-2-51 6Z"/>
+    </g>
+    <path d="M877 84q7-1 11 4 2-7 12-8-9 4-11 12-5-6-12-8Zm34-20q5 0 8 3 3-5 9-5-6 3-9 8-3-4-8-6Zm-59 42q4 0 6 2 3-4 7-3-4 1-7 6-2-3-6-5Z" fill="#253754"/>
+
+    <!-- 层叠的山脊 -->
+    <path fill="#cb8674" d="M628 210l154-63 42 9 31-12 16 4 25-7 21 13 19 2 29 13 28-11 32-4 31-15 24 4 20-7 16 2 43-19 41 5v146H628Z"/>
+    <path fill="#9a7180" d="M570 206l192-73 20 2 28 15 42 9 18 12 15-1 34 13 47 2 37-14 35-1 51-25 31-2 44-31 36-19v177H570Z"/>
+    <path fill="#5a6080" d="M438 230l200-42 72-42 65 33 38 5 26 10 57 7 23 8 40-6 31-14 45-4 19-9 35 1 50-24 19-17 42-15v149H438Z"/>
+    <path fill="#344968" d="M367 238l235-62 49 2 77 21 12-2 92 23 30 2 59 21 66-29 68-12 145-41v109H367Z"/>
+    <rect width="1200" height="270" fill="url(#night)"/>
+
+    <!-- 山顶的远行者 -->
+    <g fill="#091a30">
+      <path d="M825 270l59-13 36-17 32-9 26-18 17-4 16-12 24-4 11-7 26-1 15 10 31 6 25 16 57 14v39Z"/>
+      <path d="M1074 270l36-44 43-27 17-2 30-21v94Z"/>
+      <use xlink:href="#pine" transform="translate(1128 174) scale(.64)"/>
+      <use xlink:href="#pine" transform="translate(1151 153) scale(.9)"/>
+      <use xlink:href="#pine" transform="translate(1174 122) scale(1.22)"/>
+      <use xlink:href="#pine" transform="translate(1198 106) scale(1.55)"/>
+      <circle cx="1055" cy="136" r="5.2"/>
+      <path d="M1052 140h7l6 7-1 13-3 4 2 20 3 3h-8l-3-19-6 20h-9l6-5 4-21-2-6-5 9-2-2 6-17Z"/>
+      <rect x="1061" y="144" width="7" height="16" rx="3" transform="rotate(-8 1065 152)"/>
+      <path d="M1044 162l-9 32" fill="none" stroke="#091a30" stroke-width="1.6"/>
+    </g>
+    <path fill="#f26739" d="M1050 141l10-2 9 2 13-3 10 2-9 1-12 5-11-3-9 2Z"/>
+    <g opacity=".85">
+      <use xlink:href="#star" x="126" y="41"/>
+      <use xlink:href="#star" x="720" y="223"/>
+      <use xlink:href="#star" x="792" y="57"/>
+      <path fill="#d4edff" d="M40 182h2v2h-2zm285-139h2v2h-2zm182 185h2v2h-2zM623 34h2v2h-2zm123 91h2v2h-2zm109-95h2v2h-2zm273 10h2v2h-2z"/>
+    </g>
+
+    <!-- 双语标语 -->
+    <text x="396" y="143" text-anchor="middle" font-size="76" font-weight="900" letter-spacing="5"
+          font-family="Songti SC, STSong, Noto Serif CJK SC, Noto Serif SC, SimSun, serif"
+          fill="#fffaf0">此时此刻<tspan dx="29" fill="#ffd48b">非你莫属</tspan></text>
+    <text x="396" y="199" text-anchor="middle" font-size="36" font-weight="500" letter-spacing="2"
+          font-family="Avenir Next, Segoe UI, Arial, sans-serif" fill="#dfecff">The time is now. You’re the one.</text>
+  </g>
+</svg>
